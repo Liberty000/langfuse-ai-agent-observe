@@ -1,0 +1,10 @@
+{
+  "yaml.customTags": [
+    "!override sequence",
+    "!override mapping",
+    "!override scalar",
+    "!reset sequence",
+    "!reset mapping",
+    "!reset scalar"
+  ]
+}

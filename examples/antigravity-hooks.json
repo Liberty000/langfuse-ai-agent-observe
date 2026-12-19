@@ -1,0 +1,12 @@
+{
+  "langfuse-tracer": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node D:/projects/langfuse/hooks/antigravity-to-langfuse.mjs",
+        "timeout": 15
+      }
+    ]
+  }
+}

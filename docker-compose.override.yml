@@ -1,0 +1,38 @@
+name: langfuse-local
+
+services:
+  langfuse-web:
+    ports: !override
+      - "127.0.0.1:3100:3000"
+    env_file:
+      - .env
+    environment:
+      NEXTAUTH_URL: http://localhost:3100
+      LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT: http://localhost:19090
+      LANGFUSE_S3_MEDIA_UPLOAD_INTERNAL_ENDPOINT: http://minio:9000
+      LANGFUSE_S3_BATCH_EXPORT_EXTERNAL_ENDPOINT: http://localhost:19090
+
+  langfuse-worker:
+    ports: !override []
+    env_file:
+      - .env
+    environment:
+      NEXTAUTH_URL: http://localhost:3100
+      LANGFUSE_S3_BATCH_EXPORT_EXTERNAL_ENDPOINT: http://localhost:19090
+
+  langfuse-ai-gateway:
+    ports: !override []
+
+  postgres:
+    ports: !override []
+
+  clickhouse:
+    ports: !override []
+
+  redis:
+    ports: !override []
+
+  minio:
+    ports: !override
+      - "127.0.0.1:19090:9000"
+      - "127.0.0.1:19091:9001"

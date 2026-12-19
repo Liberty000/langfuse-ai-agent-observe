@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "public_key": "pk-lf-local-agents",
+  "secret_key": "sk-lf-local-agents",
+  "base_url": "http://localhost:3100"
+}
