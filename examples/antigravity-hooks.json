@@ -4,7 +4,7 @@
     "Stop": [
       {
         "type": "command",
-        "command": "node D:/projects/langfuse/hooks/antigravity-to-langfuse.mjs",
+        "command": "node D:\\projects\\langfuse-local\\hooks\\antigravity-to-langfuse.mjs",
         "timeout": 15
       }
     ]
