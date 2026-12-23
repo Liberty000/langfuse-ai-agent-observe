@@ -3,7 +3,7 @@ name: langfuse-local
 services:
   langfuse-web:
     ports: !override
-      - "127.0.0.1:3100:3000"
+      - "3100:3000"
     env_file:
       - .env
     environment:
@@ -21,6 +21,7 @@ services:
       LANGFUSE_S3_BATCH_EXPORT_EXTERNAL_ENDPOINT: http://localhost:19090
 
   langfuse-ai-gateway:
+    profiles: ["gateway"]
     ports: !override []
 
   postgres:

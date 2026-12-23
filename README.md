@@ -2,9 +2,9 @@
 
 本项目用于在 Windows 本地（Docker Desktop）独立部署 **Langfuse** 可观测性服务，并通过 Hook / 插件集中监控 **OpenAI Codex CLI**、**Antigravity**、以及可选的 **Claude Code** 的会话流量、Token 构成（Input / Output / Cache Read）与工具调用体积分布。
 
-- **完全本地化**：所有服务仅绑定 `127.0.0.1`，代码与 Prompt 不出本机。
-- **与 `what2eat` 零冲突**：独立 Docker Compose 项目名（`langfuse-local`），避开 `what2eat` 占用的 `3000`、`3001`、`4983`、`5432`、`9090` 等端口。
-- **版本说明**：官方 `main` 分支的 `docker-compose.yml` 目前默认拉取 **Langfuse v4**（`LANGFUSE_IMAGE_TAG:-4`），并包含可选的 `langfuse-ai-gateway` 容器（共 7 个容器）。如需锁定为 v3，可在 `.env` 中新增 `LANGFUSE_IMAGE_TAG=3`。
+- **完全本地化**：除了web所有服务仅绑定 `127.0.0.1`，代码与 Prompt 不出本机。
+- **与其他项目零冲突**：独立 Docker Compose 项目名（`langfuse-local`），避开 `what2eat` 占用的 `3000`、`3001`、`4983`、`5432`、`9090` 等端口。
+- **版本说明**：官方 `main` 分支的 `docker-compose.yml` 目前默认拉取 **Langfuse v4**（`LANGFUSE_IMAGE_TAG:-4`），并包含可选的 `langfuse-ai-gateway` 容器（共 7 个容器）。
 
 ---
 
