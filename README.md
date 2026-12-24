@@ -63,7 +63,7 @@ docker compose stop
 docker compose start
 
 # 5. 升级官方编排文件与镜像
-curl.exe -fsSL -o docker-compose.yml https://raw.githubusercontent.com/langfuse/langfuse/main/docker-compose.yml
+curl -fsSL -o docker-compose.yml https://raw.githubusercontent.com/langfuse/langfuse/main/docker-compose.yml
 docker compose pull
 docker compose up -d
 
